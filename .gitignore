@@ -1,0 +1,20 @@
+# Python virtual environment
+airflow_venv/
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Airflow generated files
+airflow.cfg
+airflow.db
+airflow.db-*
+logs/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
