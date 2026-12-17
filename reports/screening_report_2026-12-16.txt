@@ -1,0 +1,5 @@
+AlzScreen Screening Summary
+Logical Date: 2026-12-16
+Total Records: 100
+Processed Records: 100
+Status: completed
